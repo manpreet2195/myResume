@@ -1,0 +1,23 @@
+.resume-footer{
+  text-align: center;
+  padding: 12px 10px;
+  font-size: 13px;
+  color: rgb(202, 186, 186);
+ 
+  margin-top: 10px;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.15)
+  
+  
+  
+}
+
+.resume-footer i{
+  margin: 0 6px;
+  color: rgb(202, 186, 186);
+}
+h4{
+text-decoration: underline;
+margin-bottom: 5px;
+}
+
+

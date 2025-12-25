@@ -1,0 +1,57 @@
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+    
+    
+    
+    body {        
+        font-family: cursive, Arial, Helvetica, sans-serif;
+        color: rgba(0, 0, 0, 0.708);
+        background-color: rgb(117, 112, 112);
+    }
+
+
+    
+    .resumeBody{
+        background-color: rgb(223, 223, 223);
+        width: 95vw;        
+        display: flex;           
+        margin: 0 auto;     /* center */
+        background-color: rgb(177, 167, 167); 
+        /* flex-direction: row; */
+              
+    }
+
+    /* ===== HEADER & NAV BAR ===== */
+header{
+  width: 100%;
+  border-bottom: 1px solid rgba(80, 78, 78, 0.25);
+  margin-top: 10px;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.15)
+}
+
+nav{
+  height: 15%;
+  margin: 0 auto;
+  padding: 8px 12px;
+  text-align: center;
+  font-size: 13px;
+}
+
+nav a{
+  color: #222;
+  text-decoration: none;
+  padding: 0 6px;
+  font-weight: 500;
+}
+
+nav a:hover{
+  text-decoration: underline;
+}
+
+   
+
+
+
